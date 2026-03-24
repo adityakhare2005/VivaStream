@@ -28,12 +28,6 @@ npm install
 The `.env.local` file is already created. If using **MongoDB Atlas**, open `.env.local` and replace the connection string:
 
 ```env
-# Local MongoDB (default — works if MongoDB is running locally)
-MONGODB_URI=mongodb://localhost:27017/vivastream
-
-# OR MongoDB Atlas (replace with your connection string)
-MONGODB_URI=mongodb+srv://username:password@cluster0.xxxxx.mongodb.net/vivastream
-```
 
 ### Step 4 — Seed the Database
 
