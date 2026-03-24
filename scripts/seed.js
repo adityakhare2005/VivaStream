@@ -11,7 +11,7 @@ const mongoose = require('mongoose')
 const bcrypt = require('bcryptjs')
 require('dotenv').config({ path: '.env.local' })
 
-const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/vivastream'
+const MONGODB_URI = process.env.MONGODB_URI || 'your database url'
 
 // Safety check — make sure env loaded correctly
 console.log('📡 Connecting to:', MONGODB_URI.includes('localhost') ? 'LOCAL MongoDB' : 'MongoDB Atlas ✅')
